@@ -55,7 +55,7 @@ public class FrameTareas extends javax.swing.JInternalFrame {
         jScrollPane2.setViewportView(TxtEscritura);
 
         jList1.setModel(new javax.swing.AbstractListModel<String>() {
-            String[] strings = { "Item 1", "Item 2", "Item 3", "Item 4", "Item 5" };
+            String[] strings = { "1.", "2.", "3.", "4.", "5.", "6.", "7.", "8.", "9." };
             public int getSize() { return strings.length; }
             public String getElementAt(int i) { return strings[i]; }
         });
